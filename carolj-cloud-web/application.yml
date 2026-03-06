@@ -1,0 +1,11 @@
+spring:
+  application:
+    name: carolj-cloud-web
+
+server:
+  port: 8080
+
+# Common configuration for carolj-cloud-web
+logging:
+  level:
+    com.carolj: INFO

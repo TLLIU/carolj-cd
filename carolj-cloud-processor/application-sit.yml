@@ -1,0 +1,15 @@
+spring:
+  profiles:
+    active: sit
+
+# SIT specific configuration for processor
+server:
+  port: 8082
+
+logging:
+  level:
+    com.carolj: INFO
+
+spring:
+  kafka:
+    bootstrap-servers: sit-kafka:9092

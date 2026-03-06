@@ -1,0 +1,21 @@
+spring:
+  application:
+    name: carolj-cloud-processor
+
+server:
+  port: 8080
+
+# Common configuration for carolj-cloud-processor
+logging:
+  level:
+    com.carolj: INFO
+
+# Processor specific config
+spring:
+  cloud:
+    stream:
+      bindings:
+        input:
+          destination: input-topic
+        output:
+          destination: output-topic

@@ -1,0 +1,16 @@
+spring:
+  profiles:
+    active: dev
+
+# Development specific configuration for gateway
+server:
+  port: 8081
+
+logging:
+  level:
+    com.carolj: DEBUG
+
+eureka:
+  client:
+    service-url:
+      defaultZone: http://localhost:8761/eureka/

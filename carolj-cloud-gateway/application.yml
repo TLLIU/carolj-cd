@@ -1,0 +1,22 @@
+spring:
+  application:
+    name: carolj-cloud-gateway
+
+server:
+  port: 8080
+
+# Common configuration for carolj-cloud-gateway
+logging:
+  level:
+    com.carolj: INFO
+
+spring:
+  cloud:
+    gateway:
+      routes:
+        - id: web-route
+          uri: lb://carolj-cloud-web
+          predicates:
+            - Path=/web/**
+          filters:
+            - StripPrefix=1

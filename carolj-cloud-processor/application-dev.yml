@@ -1,0 +1,15 @@
+spring:
+  profiles:
+    active: dev
+
+# Development specific configuration for processor
+server:
+  port: 8081
+
+logging:
+  level:
+    com.carolj: DEBUG
+
+spring:
+  kafka:
+    bootstrap-servers: localhost:9092

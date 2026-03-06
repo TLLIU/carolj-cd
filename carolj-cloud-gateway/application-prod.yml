@@ -1,0 +1,22 @@
+spring:
+  profiles:
+    active: prod
+
+# Production specific configuration for gateway
+server:
+  port: 8080
+
+logging:
+  level:
+    com.carolj: WARN
+
+eureka:
+  client:
+    service-url:
+      defaultZone: http://prod-eureka:8761/eureka/
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info,metrics

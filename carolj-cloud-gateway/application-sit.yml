@@ -1,0 +1,16 @@
+spring:
+  profiles:
+    active: sit
+
+# SIT specific configuration for gateway
+server:
+  port: 8082
+
+logging:
+  level:
+    com.carolj: INFO
+
+eureka:
+  client:
+    service-url:
+      defaultZone: http://sit-eureka:8761/eureka/

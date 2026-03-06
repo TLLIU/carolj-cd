@@ -1,0 +1,30 @@
+spring:
+  profiles:
+    active: prod
+
+# Production specific configuration
+server:
+  port: 8080
+
+logging:
+  level:
+    com.carolj: WARN
+
+# Database config for prod
+spring:
+  datasource:
+    url: jdbc:mysql://prod-db:3306/caroljdb
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    username: ${DB_USERNAME}
+    password: ${DB_PASSWORD}
+
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    show-sql: false
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info,metrics
